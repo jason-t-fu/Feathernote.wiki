@@ -1,4 +1,8 @@
-Welcome to the FSP wiki!
+Welcome to the Feathernote wiki!
+
+~Link to Feathernote~
+***
+
 
  * [MVP Lists](https://github.com/jason-t-fu/FeatherNote/wiki/MVP-List)
  * [Schema](https://github.com/jason-t-fu/FSP/wiki/Database-Schema)
