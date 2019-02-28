@@ -1,6 +1,6 @@
 Welcome to the Feathernote wiki!
 
-~Link to Feathernote~
+[Feathernote](https://feather-evernote.herokuapp.com/)
 ***
 
 
