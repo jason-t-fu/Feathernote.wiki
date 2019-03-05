@@ -37,7 +37,6 @@
 | `id`          | integer   | not null, primary key                  |
 | `title`       | string    | not null, indexed                      |
 | `owner_id`    | integer   | not null, indexed, foreign key         |
-| `note_id`     | integer   | not null, indexed, unique, foreign key |
 | `created_at`  | date      | not null                               |
 | `modified_at` | date      | not null                               |
 
@@ -69,13 +68,11 @@
 | `tag_id`      | integer   | not null, indexed, foreign key |
 | `note_id`     | integer   | not null, indexed, foreign key |
 | `owner_id`    | integer   | not null, indexed, foreign key |
-| `created_at`  | date      | not null                       |
 | `modified_at` | date      | not null                       |
 
 * Joins table for the many-to-many relationship between notes and tags
 * `tag_id` references `tags`
 * `note_id` references `notes`
-* index on `[owner_id, tag_id], unique: true`
 * index on `[tag_id, note_id], unique: true`
 * index on `note_id`
 
