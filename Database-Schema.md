@@ -43,8 +43,6 @@
 * index on `[owner_id, title], unique: true`
 * `owner_id` references `users`
 * index on `title`
-* `note_id` references `notes`
-* index on `note_id`
 
 
 ## `tags`
@@ -67,7 +65,7 @@
 | `id`          | integer   | not null, primary key          |
 | `tag_id`      | integer   | not null, indexed, foreign key |
 | `note_id`     | integer   | not null, indexed, foreign key |
-| `owner_id`    | integer   | not null, indexed, foreign key |
+| `created_at`  | date      | not null                       |
 | `modified_at` | date      | not null                       |
 
 * Joins table for the many-to-many relationship between notes and tags
